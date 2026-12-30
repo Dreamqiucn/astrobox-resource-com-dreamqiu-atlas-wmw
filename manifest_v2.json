@@ -1,0 +1,136 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.wmw",
+    "restype": "other",
+    "name": "小鳄鱼爱洗澡",
+    "description": "小顽皮已经抱着小黄鸭坐进了浴缸，花洒里却一滴水也没有。水就藏在头顶的泥土里，动动手指，帮它洗个痛快澡吧！\n\n沿着屏幕划开泥土，给清水挖出一条通往管口的路。直着挖，水很快就能流进浴室，可角落里还有一只小鸭没碰到水。试着留一道土墙，先蓄水，再开个小口，让水流拐个弯，一次点亮三只小鸭。\n\n越往下挖，地下的机关越多。用水流触发开关，引爆炸弹开路，别让紫色毒水混进清水。要是挖到了埋在地下的收藏品，露出大半就能自动收下。\n\n小顽皮的故事共有 10 个章节、200 张地图。切换到神秘鸭模式，熟悉的地图又有了新解法。你能找齐十只迷你鸭，追上会瞬移的小鸭，再给超大鸭攒够水吗？\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-pro-8.png",
+      "media/09-pro-9.png",
+      "media/10-narrow-1.png",
+      "media/11-narrow-2.png",
+      "media/12-narrow-3.png",
+      "media/13-narrow-4.png",
+      "media/14-narrow-5.png",
+      "media/15-narrow-6.png",
+      "media/16-narrow-7.png",
+      "media/17-narrow-8.png",
+      "media/18-narrow-9.png",
+      "media/19-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.wmw",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.1",
+      "file_name": "",
+      "versionCode": 12,
+      "updatelogs": [
+        {
+          "version": "1.1",
+          "content": "优化启动、切页和水流较多时的流畅度，改善低内存设备的稳定性。暂停菜单可分别开关精细水流和结算动画。调整小顽皮等水和冲澡的动作，压缩首页缓存。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.wmw"
+      }
+    }
+  }
+}
